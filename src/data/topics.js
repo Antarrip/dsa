@@ -1,0 +1,28 @@
+export const topics = [
+  { slug: 'complexity', name: 'Time & Space Complexity', icon: '⏱️', level: 'Beginner',
+    description: 'Big-O notation and how to reason about the cost of an algorithm before you write it.' },
+  { slug: 'arrays', name: 'Arrays', icon: '📊', level: 'Beginner',
+    description: 'Indexing, two pointers, prefix sums, sliding window and Kadane’s algorithm.' },
+  { slug: 'strings', name: 'Strings', icon: '🔤', level: 'Beginner',
+    description: 'Character counting, palindromes, and common string manipulation patterns.' },
+  { slug: 'hashing', name: 'Hashing', icon: '#️⃣', level: 'Beginner',
+    description: 'Hash maps and sets for O(1) lookups — the go-to tool for many interview problems.' },
+  { slug: 'searching', name: 'Searching', icon: '🔍', level: 'Beginner',
+    description: 'Linear and binary search, and searching on the answer space.' },
+  { slug: 'sorting', name: 'Sorting', icon: '📶', level: 'Intermediate',
+    description: 'Bubble, merge and quick sort — how they work and when to use each one.' },
+  { slug: 'stack-queue', name: 'Stacks & Queues', icon: '🥞', level: 'Intermediate',
+    description: 'LIFO and FIFO structures for matching brackets, expression evaluation and BFS.' },
+  { slug: 'linked-list', name: 'Linked Lists', icon: '🔗', level: 'Intermediate',
+    description: 'Pointer manipulation, fast/slow pointers and in-place reversal.' },
+  { slug: 'recursion', name: 'Recursion', icon: '🔁', level: 'Intermediate',
+    description: 'Base cases, call stacks and breaking problems into smaller sub-problems.' },
+  { slug: 'trees', name: 'Trees', icon: '🌳', level: 'Advanced',
+    description: 'Binary trees, DFS/BFS traversals and recursive tree algorithms.' },
+  { slug: 'graphs', name: 'Graphs', icon: '🕸️', level: 'Advanced',
+    description: 'Adjacency lists, grids, BFS/DFS and connected components.' },
+  { slug: 'dp', name: 'Dynamic Programming', icon: '🧩', level: 'Advanced',
+    description: 'Memoization and tabulation for overlapping sub-problems.' },
+]
+
+export const getTopic = (slug) => topics.find((t) => t.slug === slug)
