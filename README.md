@@ -11,6 +11,7 @@ npm install
 npm run dev
 ```
 
+
 Demo login (frontend-only until the backend is added):
 
 | Email | Password |
