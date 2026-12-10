@@ -6,7 +6,7 @@ Built with **Vite + React 19 + Tailwind CSS v4 + React Router**.
 
 ## Getting started
 
-```bash
+```bash 
 npm install
 npm run dev
 ```
